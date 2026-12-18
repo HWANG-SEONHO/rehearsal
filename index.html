@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiexr</title>
+<meta name="claude:search" content="Fiexr 발표 사이트. 하드디스크와 서버실 영상 배경 위에 소개, 진단, 방법, 한계, 질의 장면이 이어지는 한국어 발표용 페이지이며, 스크롤하고 장면을 넘기며 본다. 어두운 배경에 주황 포인트 색의 프레젠테이션 사이트.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>
+html,body{margin:0;height:100%;background:#000;overflow:hidden}
+/* 어떤 창 크기에서도 같은 1600x900 화면을 비율 그대로 맞춰 보여 준다 */
+#st{position:absolute;left:50%;top:50%;width:1600px;height:900px;border:0;background:#000;transform:translate(-50%,-50%) scale(var(--k,1));transform-origin:center center}
+/* 폭 700 미만(휴대폰)은 틀 없이 원래 반응형 그대로 */
+body.nat #st{left:0;top:0;width:100%;height:100%;transform:none}
+</style>
+</head>
+<body>
+<iframe id="st" src="deck.html" allow="autoplay; fullscreen" title="Fiexr"></iframe>
+<script>
+var st=document.getElementById('st');
+function fit(){var W=innerWidth,H=innerHeight;document.body.classList.toggle('nat',W<700);st.style.setProperty('--k',Math.min(W/1600,H/900))}
+addEventListener('resize',fit);fit();
+function foc(){try{st.contentWindow.focus()}catch(e){}}
+st.addEventListener('load',foc);addEventListener('focus',foc);addEventListener('pointerdown',foc);
+</script>
+</body>
+</html>
