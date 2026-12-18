@@ -61,7 +61,6 @@
 ![학습](screenshots/04-05-학습.jpg)
 ![비교](screenshots/04-06-비교.jpg)
 ![점수](screenshots/04-07-점수.jpg)
-![요청서](screenshots/04-08-요청서.jpg)
 ![승인](screenshots/04-09-승인.jpg)
 ![알림](screenshots/04-10-알림.jpg)
 ![반복](screenshots/04-11-반복.jpg)
